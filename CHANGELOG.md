@@ -9,6 +9,11 @@ versions follow [Semantic Versioning](https://semver.org/).
 - Registry entry `io.github.neubuot/verifile` (`server.verifile.json`) for the public Verifile instance at
   `https://verifile.it/mcp`. A tag publishes both entries, and the publish workflow can be started manually for one
   of them. CI validates both files.
+- Sample application `examples/beweismappe` (in German): seals a whole folder with a single proof through the
+  Verifile instance, using a manifest in `sha256sum` format and the tools `get_anchoring_quota`, `anchor_proof` and
+  `check_proof`. A second stage hands two read-only tools to a Claude model. The bundled sample folder is anchored
+  for real (block 443710), `tests/test_examples.py` keeps it byte-identical and runs the application against the
+  server in process.
 
 ## [1.6.0] - 2026-11-18
 

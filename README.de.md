@@ -48,6 +48,8 @@ Im Browser zeigt dieselbe Adresse die [Landingpage](https://doi-api.sendlabs.de/
 
 **Profil Verifile:** Mit `DOI_MCP_PROFILE=verifile` bietet derselbe Server nur die vier Nachweis-Werkzeuge an und meldet sich als Verifile. Eine öffentliche Instanz läuft unter `https://verifile.it/mcp`, beschrieben auf [verifile.it/developers](https://verifile.it/developers/) und im MCP-Verzeichnis als `io.github.neubuot/verifile` eingetragen.
 
+**Beispiele:** [`examples/check_proof.py`](examples/check_proof.py) prüft den Nachweis einer Datei in wenigen Zeilen Python. [`examples/beweismappe`](examples/beweismappe/) ist eine kleine vollständige Anwendung: Sie versiegelt einen ganzen Ordner mit einem einzigen Nachweis über die Verifile-Instanz und meldet später geänderte, fehlende und neue Dateien. Die mitgelieferte Beispielmappe ist echt verankert.
+
 ## Was ein Nachweis belegt
 
 - Der Zeitstempel bleibt dauerhaft in der Blockchain, die Verankerungstransaktion und ihre Blockzeit gehen nicht verloren.

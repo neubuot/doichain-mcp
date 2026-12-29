@@ -1,0 +1,5 @@
+# Kern (beweismappe.py), getestet mit mcp 2.3.0 und Python 3.14
+mcp>=2.3,<3
+
+# Nur für die Ausbaustufe assistent.py, getestet mit anthropic 2.10.0
+anthropic[mcp]>=2.10,<3

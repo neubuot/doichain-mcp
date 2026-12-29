@@ -52,6 +52,10 @@ target-version = "py311"
 select = ["E", "F", "W", "I", "B", "UP"]
 ignore = ["B008"]
 
+[tool.ruff.lint.isort]
+# examples/beweismappe/assistent.py imports its neighbour beweismappe.py
+known-first-party = ["beweismappe"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]

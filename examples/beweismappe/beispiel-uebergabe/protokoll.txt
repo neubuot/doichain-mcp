@@ -1,0 +1,19 @@
+Übergabeprotokoll (frei erfundenes Beispiel)
+
+Wohnung:      Musterstraße 1, 2. Obergeschoss links, 12345 Musterstadt
+Übergabe am:  18.11.2026, 14:00 Uhr
+Vermieterin:  Erika Mustermann
+Mieter:       Max Mustermann
+
+Zustand
+- Flur: Wände frisch gestrichen, Laminat ohne Schäden.
+- Küche: Arbeitsplatte mit einem Brandfleck neben dem Herd (siehe fotos/kueche.png).
+- Bad: Silikonfuge an der Wanne erneuert, Spiegelschrank ohne Mängel (siehe fotos/bad.png).
+- Wohnzimmer: zwei Dübellöcher an der Fensterwand, sonst ohne Mängel.
+
+Schlüssel
+- 2 Haustürschlüssel, 2 Wohnungsschlüssel, 1 Briefkastenschlüssel übergeben.
+
+Zählerstände stehen in zaehlerstaende.csv.
+
+Beide Seiten haben eine Kopie dieser Mappe erhalten.

@@ -1,0 +1,3 @@
+# Die Beispielmappe ist versiegelt. Git darf ihre Dateien nicht anfassen (keine Zeilenenden umwandeln),
+# sonst stimmen die Fingerabdrücke nicht mehr.
+beispiel-uebergabe/** -text

@@ -98,7 +98,7 @@ Turn on **Settings → Security and login → Developer mode**, then create an a
 | Authentication | none, optionally your own key in the `X-API-Key` header |
 | Protocol versions | 2024-11-05, 2025-03-26, 2025-06-18, 2025-11-25, 2026-07-28 |
 
-Try it without an AI client using the [MCP Inspector](https://github.com/modelcontextprotocol/inspector): `npx @modelcontextprotocol/inspector`, choose *Streamable HTTP* and enter the URL. A small Python example is in [`examples/check_proof.py`](examples/check_proof.py).
+Try it without an AI client using the [MCP Inspector](https://github.com/modelcontextprotocol/inspector): `npx @modelcontextprotocol/inspector`, choose *Streamable HTTP* and enter the URL. A small Python example is in [`examples/check_proof.py`](examples/check_proof.py). A complete sample application, written in German, is in [`examples/beweismappe`](examples/beweismappe/): it seals a whole folder with a single proof through the Verifile instance and reports changed files later.
 
 ## Tools
 
